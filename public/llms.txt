@@ -1,0 +1,29 @@
+# MusiAmp — 3D Offline Music & Bass Pro
+
+> Publisher: RR Tech Labs (Lucknow, India)
+> Contact: royalrajawat247@gmail.com | WhatsApp: +91 95552 97402
+> Price: 100% Free Edition (Zero Login, Zero Cloud Uploads)
+> App URL: https://ais-pre-v22qzdll2t4x4lxkmfbvec-522547531590.asia-northeast1.run.app
+
+## Overview
+MusiAmp is a privacy-first Progressive Web App (PWA) for playing local audio files completely offline without Wi-Fi or mobile data. All music files, metadata, directory handles, and lyrics stay strictly on the user's device inside browser IndexedDB.
+
+## Key Capabilities
+- **1-Tap Auto-Scan Music**: Smart recursive scanning via saved File System Access directory handle (with instant `webkitdirectory` multi-file fallback), automatic deduplication by filename and size, and live scan progress readout.
+- **Supported Formats**: MP3, WAV, M4A, OGG, FLAC, AAC, and WebM (plus synced `.lrc` lyrics).
+- **Hardware-Grade 5-Band Pro DSP Equalizer**: Real-time Web Audio API filtering, 200% Mega Bass boost, preamp gain control, limiter protection, and curated audio presets.
+- **8D Spatial Sound**: Smooth stereo auto-pan effect for headphone listening.
+- **3D Studio Visualizers**: Interactive Cyber Sphere, Vinyl Turntable, Neon Spectrum, and Pulse Core modes with selectable 3D Magic Music backdrop categories over Pure AMOLED Black.
+- **Bilingual UI**: Instant English (`EN`) and Hindi (`हिंदी`) switching across every control, policy, and FAQ.
+- **Installable Offline PWA**: Home screen installation via `beforeinstallprompt` with clear iOS/Android manual install guides.
+
+## Privacy & Security
+- Zero account login or telemetry counters shown to users.
+- Zero server uploads of audio files, folder names, or listening history.
+- Local library management allows inspecting saved track count/storage usage and clearing cached data in one confirmation step.
+
+## Sister Apps by RR Tech Labs
+- JobReady CV Maker: https://jobready-resume-cv-maker.web.app/
+- PurePDF Scanner & Editor: https://purepdf-offline-pdf-scan-72f70.web.app/
+- Royal Calculator Vault: https://calculator-royal-vault.web.app/
+- RR Digital Seva: https://rr-digital-seva.web.app/
