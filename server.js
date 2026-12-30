@@ -18,7 +18,7 @@ app.use((req, res, next) => {
   next();
 });
 
-// Serve SEO & public assets (robots.txt, sitemap.xml, llms.txt) at root URLs
+// Serve SEO & public assets (robots.txt, sitemap.xml, llms.txt, icons) at root URLs
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Serve static files from root
