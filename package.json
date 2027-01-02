@@ -3,7 +3,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "build": "echo 'No build required'",
+    "build": "node -e \"const fs=require('fs'),p=require('path');fs.rmSync('dist',{recursive:true,force:true});fs.mkdirSync('dist',{recursive:true});['index.html','manifest.json','sw.js','icon-192.png','icon-512.png'].forEach(f=>{if(fs.existsSync(f))fs.copyFileSync(f,p.join('dist',f));});['lib','src','public'].forEach(d=>{if(fs.existsSync(d))fs.cpSync(d,p.join('dist',d),{recursive:true});});if(fs.existsSync('public'))fs.cpSync('public','dist',{recursive:true});['node_modules/three/build/three.module.js','node_modules/three/build/three.core.js','node_modules/three/examples/jsm/environments/RoomEnvironment.js'].forEach(f=>{const dst=p.join('dist',f);fs.mkdirSync(p.dirname(dst),{recursive:true});fs.copyFileSync(f,dst);});console.log('Built dist/ successfully');\"",
     "lint": "echo 'No lint required'"
   },
   "dependencies": {

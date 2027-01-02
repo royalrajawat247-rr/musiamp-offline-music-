@@ -5280,6 +5280,10 @@
       padding-bottom: calc(160px + env(safe-area-inset-bottom, 0px));
     }
 
+    body.tab-eq .main-scroll {
+      padding-bottom: calc(196px + env(safe-area-inset-bottom, 0px));
+    }
+
     .mini-player {
       position: relative;
       pointer-events: auto;
@@ -6302,7 +6306,7 @@
           <canvas id="boxBSceneCanvas" class="mini-scene-canvas" aria-hidden="true"></canvas>
           <button type="button" id="boxBCloseBtn" class="mini-scene-close-btn" aria-label="Dismiss 3D Music Characters" onclick="dismissMiniScene('boxB')">×</button>
 
-          <img src="src/assets/images/offline_library_headphones_1798649843373.jpg" alt="Your Offline Music Library" width="64" height="64" style="width:64px; height:64px; border-radius:16px; object-fit:cover; display:block; margin:0 auto 10px; border:1px solid rgba(255,255,255,0.14); box-shadow:0 8px 22px rgba(0,0,0,0.55);" />
+          <img src="src/assets/images/offline_library_headphones_1798649843373.jpg" alt="Your Offline Music Library" width="64" height="64" loading="eager" decoding="sync" style="width:64px; height:64px; border-radius:16px; object-fit:cover; display:block; margin:0 auto 10px; border:1px solid rgba(255,255,255,0.14); box-shadow:0 8px 22px rgba(0,0,0,0.55);" />
           <div class="welcome-title grad-song" id="lblWelcomeTitle">Your Offline Music Library</div>
           <div class="welcome-actions">
             <button type="button" class="btn-autoscan" id="welcomeAutoScanBtn" onclick="dismissMiniScene('boxB'); autoScanMusic();" aria-label="Auto-Scan Music from Device Folders">
@@ -6739,8 +6743,9 @@
               </div>
             </div>
             <!-- Tools / DSP Bottom 300x250 Sandboxed Display Container -->
-            <div class="adsterra-wrap" id="toolsAdsterraWrap" style="margin: 12px auto 4px; padding: 0;">
+            <div class="adsterra-wrap" id="toolsAdsterraWrap" style="margin: 12px auto 8px; padding: 0;">
               <iframe width="300" height="250" sandbox="allow-scripts" srcdoc="&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;body style='margin:0;padding:0;background:#060810;width:300px;height:250px;overflow:hidden;'&gt;&lt;/body&gt;&lt;/html&gt;" style="border:1px solid rgba(255,255,255,0.10); border-radius:12px; background:#060810; display:block;" title="Display Container"></iframe>
+              <div class="adsterra-label">Sponsored • RR Tech Labs</div>
             </div>
           </div>
         </div>
@@ -6756,7 +6761,7 @@
             <div class="pro-showcase-top">
               <div class="pro-hero-brand-row">
                 <div class="pro-hero-emblem" aria-hidden="true">
-                  <img src="src/assets/images/emblem_hero_vinyl_1798532295500.jpg" alt="Vinyl Turntable" class="app-icon-3d-img" loading="lazy" width="38" height="38">
+                  <img src="src/assets/images/emblem_hero_vinyl_1798532295500.jpg" alt="Vinyl Turntable" class="app-icon-3d-img" loading="eager" decoding="sync" width="38" height="38">
                 </div>
                 <div class="pro-hero-title-wrap">
                   <h1 class="pro-showcase-title grad-brand" id="lblProTitle">MUSIAMP PRO • 100% FREE EDITION</h1>
@@ -6801,28 +6806,28 @@
             <div class="pro-showcase-grid">
               <button type="button" class="pro-badge-tile" data-tone="emerald" onclick="switchTab('songs')" aria-label="100% Offline Audio Library">
                 <span class="pro-badge-icon" aria-hidden="true">
-                  <img src="src/assets/images/emblem_offline_audio_1798532295061.jpg" alt="Offline Audio" class="app-icon-3d-img" loading="lazy" width="34" height="34">
+                  <img src="src/assets/images/emblem_offline_audio_1798532295061.jpg" alt="Offline Audio" class="app-icon-3d-img" loading="eager" decoding="sync" width="34" height="34">
                 </span>
                 <span class="pro-badge-label" id="lblShowcaseOffline">100% Offline Audio</span>
               </button>
 
               <button type="button" class="pro-badge-tile" data-tone="cyan" onclick="switchTab('eq')" aria-label="5-Band Pro Equalizer">
                 <span class="pro-badge-icon" aria-hidden="true">
-                  <img src="src/assets/images/emblem_pro_eq_1798532296608.jpg" alt="Pro EQ" class="app-icon-3d-img" loading="lazy" width="34" height="34">
+                  <img src="src/assets/images/emblem_pro_eq_1798532296608.jpg" alt="Pro EQ" class="app-icon-3d-img" loading="eager" decoding="sync" width="34" height="34">
                 </span>
                 <span class="pro-badge-label" id="lblShowcaseEq">5-Band Pro EQ</span>
               </button>
 
               <button type="button" class="pro-badge-tile" data-tone="purple" onclick="switchTab('eq')" aria-label="8D Spatial Sound">
                 <span class="pro-badge-icon" aria-hidden="true">
-                  <img src="src/assets/images/emblem_spatial_8d_1798532296449.jpg" alt="8D Spatial Sound" class="app-icon-3d-img" loading="lazy" width="34" height="34">
+                  <img src="src/assets/images/emblem_spatial_8d_1798532296449.jpg" alt="8D Spatial Sound" class="app-icon-3d-img" loading="eager" decoding="sync" width="34" height="34">
                 </span>
                 <span class="pro-badge-label" id="lblShowcase8d">8D Spatial Sound</span>
               </button>
 
               <button type="button" class="pro-badge-tile" data-tone="gold" onclick="switchTab('eq')" aria-label="200% Mega Bass">
                 <span class="pro-badge-icon" aria-hidden="true">
-                  <img src="src/assets/images/emblem_mega_bass_1798532295462.jpg" alt="Mega Bass" class="app-icon-3d-img" loading="lazy" width="34" height="34">
+                  <img src="src/assets/images/emblem_mega_bass_1798532295462.jpg" alt="Mega Bass" class="app-icon-3d-img" loading="eager" decoding="sync" width="34" height="34">
                 </span>
                 <span class="pro-badge-label" id="lblShowcaseBass">200% Mega Bass</span>
               </button>
@@ -6839,7 +6844,7 @@
             <!-- 1. App Language -->
             <div class="app-ctrl-row">
               <div class="app-ctrl-info">
-                <img src="src/assets/images/app_lang_typography_1798649844641.jpg" alt="App Language" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/app_lang_typography_1798649844641.jpg" alt="App Language" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="app-ctrl-texts">
                   <div class="app-ctrl-title" id="lblAppLangTitle">App Language</div>
                   <div class="app-ctrl-sub" id="lblAppLangSub">Switch interface between English &amp; Hindi</div>
@@ -6854,7 +6859,7 @@
             <!-- 2. Haptic Feedback -->
             <div class="app-ctrl-row">
               <div class="app-ctrl-info">
-                <img src="src/assets/images/haptic_phone_button_1798649844817.jpg" alt="Haptic Feedback" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/haptic_phone_button_1798649844817.jpg" alt="Haptic Feedback" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="app-ctrl-texts">
                   <div class="app-ctrl-title" id="lblHapticTitle">Haptic Feedback</div>
                   <div class="app-ctrl-sub" id="lblHapticSub">Subtle vibration on taps &amp; switches</div>
@@ -6868,7 +6873,7 @@
             <!-- 3. Gapless Crossfade -->
             <div class="app-ctrl-row">
               <div class="app-ctrl-info">
-                <img src="src/assets/images/crossfade_mixer_sliders_1798649844716.jpg" alt="Gapless Crossfade" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/crossfade_mixer_sliders_1798649844716.jpg" alt="Gapless Crossfade" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="app-ctrl-texts">
                   <div class="app-ctrl-title" id="lblCrossfadeToggleTitle">Gapless Crossfade</div>
                   <div class="app-ctrl-sub" id="lblCrossfadeToggleSub">Smoothly blend transitions between tracks</div>
@@ -6939,7 +6944,7 @@
             <!-- 0. RR Tech Labs Website -->
             <a class="ecosystem-row" id="webSocialLink" href="#" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/rr_website_laptop_1798647917336.jpg" alt="RR Tech Labs Website" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1); box-shadow:0 4px 12px rgba(6, 182, 212, 0.28);" />
+                <img src="src/assets/images/rr_website_laptop_1798647917336.jpg" alt="RR Tech Labs Website" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1); box-shadow:0 4px 12px rgba(6, 182, 212, 0.28);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title" id="lblWebSocialTitle">RR Tech Labs Website</div>
                   <div class="ecosystem-desc" id="lblWebSocialSub">Official Website</div>
@@ -6998,7 +7003,7 @@
           <div class="card" id="supportCard">
             <div class="support-card-header">
               <div class="support-hdr-left">
-                <img src="public/icons/support-mail-3d.png" class="support-hdr-icon-3d" alt="Support" width="38" height="38" />
+                <img src="public/icons/support-mail-3d.png" class="support-hdr-icon-3d" alt="Support" width="38" height="38" loading="eager" decoding="sync" />
                 <div class="support-hdr-texts">
                   <div class="ticket-desk-title grad-heading" id="lblSupportTitle">RR Tech Labs • 24/7 Support</div>
                   <div class="ticket-desk-sub" id="lblSupportSub">Help &amp; Complaint Desk</div>
@@ -7021,7 +7026,7 @@
 
             <div class="ticket-desk-box" style="margin-top:10px;">
               <div class="ticket-desk-left">
-                <img src="src/assets/images/support_ticket_slip_1798649845201.jpg" alt="Instant Ticket Desk" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/support_ticket_slip_1798649845201.jpg" alt="Instant Ticket Desk" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ticket-desk-texts">
                   <div class="ticket-desk-title" id="lblTicketDeskTitle">Instant Ticket Desk</div>
                   <div class="ticket-desk-sub" id="lblTicketDeskSub">Save locally &amp; send via email</div>
@@ -7051,7 +7056,7 @@
             <!-- 1. JobReady CV Maker -->
             <a class="ecosystem-row" data-eco-app="jobready" href="https://jobready-resume-cv-maker.web.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/eco_jobready_resume_1798649843797.jpg" alt="JobReady CV Maker" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/eco_jobready_resume_1798649843797.jpg" alt="JobReady CV Maker" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title">JobReady CV Maker</div>
                   <div class="ecosystem-desc">Offline ATS Resume &amp; CV Builder</div>
@@ -7063,7 +7068,7 @@
             <!-- 2. PurePDF Scanner & Editor -->
             <a class="ecosystem-row" data-eco-app="purepdf" href="https://purepdf-offline-pdf-scan-72f70.web.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/purepdf_flatbed_scan_1798644847537.jpg" alt="PurePDF Scanner & Editor" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/purepdf_flatbed_scan_1798644847537.jpg" alt="PurePDF Scanner & Editor" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title">PurePDF Scanner &amp; Editor</div>
                   <div class="ecosystem-desc">Watermark-Free Offline PDF Scanner</div>
@@ -7075,7 +7080,7 @@
             <!-- 3. Royal Calculator Vault -->
             <a class="ecosystem-row" data-eco-app="royalvault" href="https://calculator-royal-vault.web.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/eco_vault_calculator_1798649844402.jpg" alt="Royal Calculator Vault" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/eco_vault_calculator_1798649844402.jpg" alt="Royal Calculator Vault" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title">Royal Calculator Vault</div>
                   <div class="ecosystem-desc">Private Calculator Locker</div>
@@ -7087,7 +7092,7 @@
             <!-- 4. RR Digital Seva -->
             <a class="ecosystem-row" data-eco-app="digiseva" href="https://rr-digital-seva.web.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/eco_digiseva_form_clean_1798649863245.jpg" alt="RR Digital Seva" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/eco_digiseva_form_clean_1798649863245.jpg" alt="RR Digital Seva" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title">RR Digital Seva</div>
                   <div class="ecosystem-desc">Independent citizen guide, not a government site</div>
@@ -7099,7 +7104,7 @@
             <!-- 5. Stylish Fonts & Nickname Generator -->
             <a class="ecosystem-row" data-eco-app="stylishfonts" href="https://stylish-fonts-nicknames.web.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/eco_fonts_calligraphy_1798649844578.jpg" alt="Stylish Fonts & Nickname Generator" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/eco_fonts_calligraphy_1798649844578.jpg" alt="Stylish Fonts & Nickname Generator" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title">Stylish Fonts &amp; Nickname Generator</div>
                   <div class="ecosystem-desc">Fancy Unicode Bio &amp; Gaming Fonts</div>
@@ -7111,7 +7116,7 @@
             <!-- 6. BillBook: GST & Udhaar Khata -->
             <a class="ecosystem-row" data-eco-app="billbook" href="https://billbook-gst-udhaar-khata.web.app/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
               <div class="ecosystem-left">
-                <img src="src/assets/images/eco_billbook_ledger_1798649846519.jpg" alt="BillBook: GST & Udhaar Khata" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
+                <img src="src/assets/images/eco_billbook_ledger_1798649846519.jpg" alt="BillBook: GST & Udhaar Khata" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />
                 <div class="ecosystem-texts">
                   <div class="ecosystem-title">BillBook: GST &amp; Udhaar Khata</div>
                   <div class="ecosystem-desc">Offline GST Billing &amp; Udhaar Ledger</div>
@@ -7126,7 +7131,7 @@
             <!-- 5. RR Tech Labs Portfolio Hub -->
             <div class="soon-row">
               <div class="soon-left">
-                <img src="src/assets/images/upcoming_portfolio_desk_1798644845722.jpg" class="app-icon-3d-img" alt="RR Tech Labs Portfolio Hub" width="36" height="36" />
+                <img src="src/assets/images/upcoming_portfolio_desk_1798644845722.jpg" class="app-icon-3d-img" alt="RR Tech Labs Portfolio Hub" width="36" height="36" loading="eager" decoding="sync" />
                 <div class="ecosystem-texts">
                   <span style="font-weight:800; display:block;">RR Tech Labs Portfolio Hub</span>
                   <span style="display:block; font-size:0.68rem; color:var(--text-muted);">All-in-one developer &amp; product showcase</span>
@@ -7138,7 +7143,7 @@
             <!-- 6. AstroVani: Desi Tarot & Kundli AI -->
             <div class="soon-row">
               <div class="soon-left">
-                <img src="src/assets/images/upcoming_astrovani_astrolabe_1798644846923.jpg" class="app-icon-3d-img" alt="AstroVani: Desi Tarot & Kundli AI" width="36" height="36" />
+                <img src="src/assets/images/upcoming_astrovani_astrolabe_1798644846923.jpg" class="app-icon-3d-img" alt="AstroVani: Desi Tarot & Kundli AI" width="36" height="36" loading="eager" decoding="sync" />
                 <div class="ecosystem-texts">
                   <span style="font-weight:800; display:block;">AstroVani: Desi Tarot &amp; Kundli AI</span>
                   <span style="display:block; font-size:0.68rem; color:var(--text-muted);">Offline Kundli &amp; astrology engine</span>
@@ -7150,7 +7155,7 @@
             <!-- 7. RR QuickTools Hub -->
             <div class="soon-row">
               <div class="soon-left">
-                <img src="src/assets/images/upcoming_quicktools_bits_1798644845728.jpg" class="app-icon-3d-img" alt="RR QuickTools Hub" width="36" height="36" />
+                <img src="src/assets/images/upcoming_quicktools_bits_1798644845728.jpg" class="app-icon-3d-img" alt="RR QuickTools Hub" width="36" height="36" loading="eager" decoding="sync" />
                 <div class="ecosystem-texts">
                   <span style="font-weight:800; display:block;">RR QuickTools Hub</span>
                   <span style="display:block; font-size:0.68rem; color:var(--text-muted);">Offline productivity utility suite</span>
@@ -7162,7 +7167,7 @@
             <!-- 9. Royal Ludo: Apex Edition -->
             <div class="soon-row">
               <div class="soon-left">
-                <img src="src/assets/images/upcoming_ludo_dice_1798644846222.jpg" class="app-icon-3d-img" alt="Royal Ludo: Apex Edition" width="36" height="36" />
+                <img src="src/assets/images/upcoming_ludo_dice_1798644846222.jpg" class="app-icon-3d-img" alt="Royal Ludo: Apex Edition" width="36" height="36" loading="eager" decoding="sync" />
                 <div class="ecosystem-texts">
                   <span style="font-weight:800; display:block;">Royal Ludo: Apex Edition</span>
                   <span style="display:block; font-size:0.68rem; color:var(--text-muted);">3D tactical offline board game</span>
@@ -7196,7 +7201,7 @@
                 <div class="faq-item open">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="true">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/legal-privacy-3d.png" class="faq-emblem-3d-img" alt="Privacy Policy" width="36" height="36" />
+                      <img src="public/icons/legal-privacy-3d.png" class="faq-emblem-3d-img" alt="Privacy Policy" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="legalPrivacyQ">100% On-Device Privacy Policy</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7210,7 +7215,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/legal-terms-3d.png" class="faq-emblem-3d-img" alt="Terms & Conditions" width="36" height="36" />
+                      <img src="public/icons/legal-terms-3d.png" class="faq-emblem-3d-img" alt="Terms & Conditions" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="legalTermsQ">Terms &amp; Conditions</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7224,7 +7229,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/legal-disclaimer-3d.png" class="faq-emblem-3d-img" alt="Disclaimer & Hearing Safety" width="36" height="36" />
+                      <img src="public/icons/legal-disclaimer-3d.png" class="faq-emblem-3d-img" alt="Disclaimer & Hearing Safety" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="legalDisclaimerQ">Disclaimer &amp; Hearing Safety</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7238,7 +7243,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/legal-data-3d.png" class="faq-emblem-3d-img" alt="Data Safety" width="36" height="36" />
+                      <img src="public/icons/legal-data-3d.png" class="faq-emblem-3d-img" alt="Data Safety" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="legalDataSafetyQ">Data Safety &amp; Clear Local Library</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7260,7 +7265,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/legal-about-3d.png" class="faq-emblem-3d-img" alt="About RR Tech Labs" width="36" height="36" />
+                      <img src="public/icons/legal-about-3d.png" class="faq-emblem-3d-img" alt="About RR Tech Labs" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="legalAboutQ">About RR Tech Labs <span class="legal-version-badge">v3.0</span></span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7297,7 +7302,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/legal-support-3d.png" class="faq-emblem-3d-img" alt="Direct Support" width="36" height="36" />
+                      <img src="public/icons/legal-support-3d.png" class="faq-emblem-3d-img" alt="Direct Support" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="legalSupportQ">Direct Support &amp; Bug Report</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7319,7 +7324,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/faq-scan-3d.png" class="faq-emblem-3d-img" alt="Auto-Scan Music" width="36" height="36" />
+                      <img src="public/icons/faq-scan-3d.png" class="faq-emblem-3d-img" alt="Auto-Scan Music" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="faqQ1">How does 1-Tap Auto-Scan Music work?</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7333,7 +7338,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/faq-offline-3d.png" class="faq-emblem-3d-img" alt="Offline Playback & EQ" width="36" height="36" />
+                      <img src="public/icons/faq-offline-3d.png" class="faq-emblem-3d-img" alt="Offline Playback & EQ" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="faqQ2">Does offline playback, 5-Band EQ &amp; 8D work without Wi-Fi?</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7347,7 +7352,7 @@
                 <div class="faq-item">
                   <button type="button" class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
                     <span class="faq-trigger-left">
-                      <img src="public/icons/faq-install-3d.png" class="faq-emblem-3d-img" alt="Install MusiAmp" width="36" height="36" />
+                      <img src="public/icons/faq-install-3d.png" class="faq-emblem-3d-img" alt="Install MusiAmp" width="36" height="36" loading="eager" decoding="sync" />
                       <span id="faqQ3">How do I install MusiAmp on my Home Screen?</span>
                     </span>
                     <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
@@ -7417,7 +7422,7 @@
               <circle id="vinylProgressRing" cx="21" cy="21" r="19" fill="none" stroke="url(#vinylRingGrad)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="119.38"/>
             </svg>
             <div class="vinyl-disc-btn" id="miniVinylDisc" onclick="handleMiniVinylDiscClick(event)" title="Track Art / Pick Audio Files">
-              <img src="public/icons/vinyl-disc-3d.png" id="miniVinylImg" class="mini-vinyl-3d-img" alt="Vinyl Disc" />
+              <img src="public/icons/vinyl-disc-3d.png" id="miniVinylImg" class="mini-vinyl-3d-img" alt="Vinyl Disc" loading="eager" decoding="sync" />
             </div>
           </div>
 
@@ -7495,28 +7500,28 @@
 
     <button type="button" class="nav-btn active" id="nav-songs" onclick="switchTab('songs')">
       <span class="nav-emblem-tile" data-nav-tone="songs" aria-hidden="true">
-        <img src="public/icons/nav-songs-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" />
+        <img src="public/icons/nav-songs-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" loading="eager" decoding="sync" />
       </span>
       <span class="nav-tab-label" id="navLblSongs">Songs</span>
     </button>
 
     <button type="button" class="nav-btn" id="nav-studio" onclick="switchTab('studio')">
       <span class="nav-emblem-tile" data-nav-tone="studio" aria-hidden="true">
-        <img src="public/icons/nav-studio-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" />
+        <img src="public/icons/nav-studio-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" loading="eager" decoding="sync" />
       </span>
       <span class="nav-tab-label" id="navLblStudio">Studio</span>
     </button>
 
     <button type="button" class="nav-btn" id="nav-eq" onclick="switchTab('eq')">
       <span class="nav-emblem-tile" data-nav-tone="eq" aria-hidden="true">
-        <img src="public/icons/nav-eq-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" />
+        <img src="public/icons/nav-eq-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" loading="eager" decoding="sync" />
       </span>
       <span class="nav-tab-label" id="navLblEq">Equalizer</span>
     </button>
 
     <button type="button" class="nav-btn" id="nav-settings" onclick="switchTab('settings')">
       <span class="nav-emblem-tile" data-nav-tone="settings" aria-hidden="true">
-        <img src="public/icons/nav-settings-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" />
+        <img src="public/icons/nav-settings-3d.png" class="nav-icon-3d-img" alt="" width="34" height="34" loading="eager" decoding="sync" />
       </span>
       <span class="nav-tab-label" id="navLblSettings">Settings</span>
     </button>
@@ -7604,7 +7609,7 @@
 
         <a class="hub-app-row" id="hubWebsiteSocialLink" href="#" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
           <div class="ecosystem-left">
-            <img src="src/assets/images/rr_website_laptop_1798647917336.jpg" alt="RR Tech Labs Website" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1); box-shadow:0 4px 12px rgba(6, 182, 212, 0.28);" />
+            <img src="src/assets/images/rr_website_laptop_1798647917336.jpg" alt="RR Tech Labs Website" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1); box-shadow:0 4px 12px rgba(6, 182, 212, 0.28);" />
             <div class="ecosystem-texts">
               <div class="ecosystem-title" id="lblHubWebTitle">RR Tech Labs Website</div>
               <div class="ecosystem-desc" id="lblHubWebSub">Official Website</div>
@@ -9547,19 +9552,20 @@
           { r: 1.18, tube: 0.020, color: 0x38bdf8, tiltX: 1.18, tiltY: 0.25, speed: 0.78 },
           { r: 1.38, tube: 0.018, color: 0xa855f7, tiltX: -1.10, tiltY: -0.40, speed: -0.64 },
           { r: 1.58, tube: 0.016, color: 0xfbbf24, tiltX: 0.88, tiltY: 0.62, speed: 0.52 },
-          { r: 1.82, tube: 0.014, color: 0xf472b6, tiltX: -0.95, tiltY: 0.48, speed: -0.44 }
+          { r: 1.82, tube: 0.014, color: 0xffd700, emissive: 0xf59e0b, metalness: 0.92, roughness: 0.16, isOuterGold: true, tiltX: -0.95, tiltY: 0.48, speed: -0.44 }
         ];
         const neonRings = neonRingSpecs.map((spec) => {
           const g = new THREE.Group();
           g.rotation.set(spec.tiltX, spec.tiltY, 0);
+          const emissiveHex = spec.emissive ?? spec.color;
           const mat = new THREE.MeshStandardMaterial({
             color: spec.color,
-            emissive: spec.color,
-            emissiveIntensity: 1.15,
-            metalness: 0.55,
-            roughness: 0.20,
+            emissive: emissiveHex,
+            emissiveIntensity: spec.isOuterGold ? 0.55 : 1.15,
+            metalness: spec.metalness ?? 0.55,
+            roughness: spec.roughness ?? 0.20,
             transparent: true,
-            opacity: 0.90
+            opacity: spec.isOuterGold ? 0.96 : 0.90
           });
           const torus = new THREE.Mesh(new THREE.TorusGeometry(spec.r, spec.tube, 14, 72), mat);
           g.add(torus);
@@ -9568,9 +9574,9 @@
             const beacon = new THREE.Mesh(
               new THREE.SphereGeometry(0.048, 12, 12),
               new THREE.MeshStandardMaterial({
-                color: 0xffffff,
-                emissive: spec.color,
-                emissiveIntensity: 1.75
+                color: spec.isOuterGold ? 0xffd700 : 0xffffff,
+                emissive: emissiveHex,
+                emissiveIntensity: spec.isOuterGold ? 0.95 : 1.75
               })
             );
             const ang = b * Math.PI;
@@ -9578,7 +9584,7 @@
             g.add(beacon);
           }
           rootGroup.add(g);
-          return { group: g, mat, speed: spec.speed, baseColor: spec.color };
+          return { group: g, mat, speed: spec.speed, baseColor: spec.color, emissiveColor: emissiveHex, isOuterGold: Boolean(spec.isOuterGold) };
         });
 
         // 3. 36-Bar 3D Radial Neon Equalizer Ring Orbiting the Cyber Sphere
@@ -10396,6 +10402,8 @@
         if (entry && img) {
           img.setAttribute('src', entry[0]);
           img.setAttribute('alt', entry[1]);
+          img.setAttribute('loading', 'eager');
+          img.setAttribute('decoding', 'sync');
         }
       });
     }
@@ -10403,9 +10411,9 @@
     function getHubAppEmblemHtml(appId) {
       const entry = ECOSYSTEM_APP_PHOTOS[appId];
       if (entry) {
-        return `<img src="${entry[0]}" alt="${entry[1]}" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />`;
+        return `<img src="${entry[0]}" alt="${entry[1]}" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />`;
       }
-      return `<img src="public/icons/musiamp-hero-3d.png" alt="RR Tech Labs" width="44" height="44" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />`;
+      return `<img src="public/icons/musiamp-hero-3d.png" alt="RR Tech Labs" width="44" height="44" loading="eager" decoding="sync" style="width:44px; height:44px; border-radius:12px; object-fit:cover; flex-shrink:0; border:1px solid rgba(255,255,255,0.1);" />`;
     }
 
     function renderRrHubAppSuite() {
@@ -10462,11 +10470,16 @@
         webglState.cyanPoint.color.setHex(0xfbbf24);
         webglState.waveMat1.color.setHex(0x34d399);
         webglState.waveMat2.color.setHex(0xfbbf24);
-        const emeraldPalette = [0x34d399, 0xfbbf24, 0x6ee7b7, 0xfde047];
+        const emeraldPalette = [0x34d399, 0xfbbf24, 0x6ee7b7, 0xffd700];
         webglState.neonRings.forEach((r, idx) => {
-          const hex = emeraldPalette[idx % emeraldPalette.length];
-          r.mat.color.setHex(hex);
-          r.mat.emissive.setHex(hex);
+          if (r.isOuterGold) {
+            r.mat.color.setHex(0xffd700);
+            r.mat.emissive.setHex(0xf59e0b);
+          } else {
+            const hex = emeraldPalette[idx % emeraldPalette.length];
+            r.mat.color.setHex(hex);
+            r.mat.emissive.setHex(hex);
+          }
         });
       } else if (currentTheme === 'light') {
         webglState.coreMat.color.setHex(0x0284c7);
@@ -10478,11 +10491,16 @@
         webglState.cyanPoint.color.setHex(0xd97706);
         webglState.waveMat1.color.setHex(0x7c3aed);
         webglState.waveMat2.color.setHex(0xd97706);
-        const lightPalette = [0x0284c7, 0x7c3aed, 0xd97706, 0xdb2777];
+        const lightPalette = [0x0284c7, 0x7c3aed, 0xd97706, 0xffd700];
         webglState.neonRings.forEach((r, idx) => {
-          const hex = lightPalette[idx % lightPalette.length];
-          r.mat.color.setHex(hex);
-          r.mat.emissive.setHex(hex);
+          if (r.isOuterGold) {
+            r.mat.color.setHex(0xffd700);
+            r.mat.emissive.setHex(0xf59e0b);
+          } else {
+            const hex = lightPalette[idx % lightPalette.length];
+            r.mat.color.setHex(hex);
+            r.mat.emissive.setHex(hex);
+          }
         });
       } else {
         webglState.coreMat.color.setHex(0x38bdf8);
@@ -10496,7 +10514,7 @@
         webglState.waveMat2.color.setHex(0x38bdf8);
         webglState.neonRings.forEach((r) => {
           r.mat.color.setHex(r.baseColor);
-          r.mat.emissive.setHex(r.baseColor);
+          r.mat.emissive.setHex(r.emissiveColor ?? r.baseColor);
         });
       }
     }
@@ -10579,7 +10597,7 @@
           binVal = (vizDataArray[(idx * 5) % vizDataArray.length] || 0) / 255;
         }
         ring.group.scale.setScalar(1 + binVal * 0.11);
-        ring.mat.emissiveIntensity = 0.85 + binVal * 1.35;
+        ring.mat.emissiveIntensity = ring.isOuterGold ? (0.45 + binVal * 0.55) : (0.85 + binVal * 1.35);
       });
 
       // Spin & Animate 36-Bar 3D Radial Neon Equalizer Ring
@@ -13084,6 +13102,7 @@
       const resolved = validTabs.includes(tabId) ? tabId : '404';
       activeTab = resolved;
       document.body.classList.toggle('tab-studio', resolved === 'studio');
+      document.body.classList.toggle('tab-eq', resolved === 'eq');
       document.querySelectorAll('.view').forEach((v) => v.classList.remove('active'));
       const target = document.getElementById(`view-${resolved}`);
       if (target) target.classList.add('active');
@@ -13636,7 +13655,7 @@
       document.querySelectorAll('.lblOpenApp').forEach((el) => { el.textContent = t.openApp; });
       const langBtn = document.getElementById('langBtnText');
       if (langBtn) {
-        langBtn.textContent = currentLang === 'en' ? 'हिंदी/EN' : 'EN/हिंदी';
+        langBtn.textContent = 'EN / हिंदी';
       }
       const pickerLbl = document.getElementById('accentPickerLabel');
       const pickerInput = document.getElementById('accentColorPicker');
@@ -13994,9 +14013,9 @@
 
     function mountSharedMusicOrbs() {
       const headerOrb = document.getElementById('headerMusicOrb');
-      if (headerOrb) headerOrb.innerHTML = '<img src="public/icons/musiamp-hero-3d.png" class="header-logo-3d-img" alt="MusiAmp" width="34" height="34" />';
+      if (headerOrb) headerOrb.innerHTML = '<img src="public/icons/musiamp-hero-3d.png" class="header-logo-3d-img" alt="MusiAmp" width="34" height="34" loading="eager" decoding="sync" />';
       const installOrb = document.getElementById('installMusicOrb');
-      if (installOrb) installOrb.innerHTML = '<img src="src/assets/images/musiamp_hero_3d_1798628882096.jpg" class="install-logo-3d-img" alt="MusiAmp" width="38" height="38" />';
+      if (installOrb) installOrb.innerHTML = '<img src="src/assets/images/musiamp_hero_3d_1798628882096.jpg" class="install-logo-3d-img" alt="MusiAmp" width="38" height="38" loading="eager" decoding="sync" />';
     }
 
     /* Boot */
